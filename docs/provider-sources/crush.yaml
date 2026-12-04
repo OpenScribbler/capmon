@@ -59,7 +59,7 @@ content_types:
   # detail curated in docs/provider-formats/crush.yaml (PR #42).
   hooks:
     sources:
-      - url: https://raw.githubusercontent.com/charmbracelet/crush/main/docs/hooks/README.md
+      - url: https://raw.githubusercontent.com/charmbracelet/crush/main/docs/config/README.md
         type: docs
         format: markdown
         extracts: [event_names, hook_config_fields, config_examples]
